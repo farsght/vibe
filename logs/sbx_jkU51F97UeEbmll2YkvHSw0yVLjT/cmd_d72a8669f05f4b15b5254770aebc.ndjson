@@ -1,0 +1,11 @@
+{"data":"\n> snap-audience-builder@0.1.0 build /vercel/sandbox\n> next build\n\n","stream":"stdout","timestamp":1757979417501}
+{"data":"  ▲ Next.js 14.2.32\n","stream":"stdout","timestamp":1757979417701}
+{"data":"  - Environments: .env.local\n","stream":"stdout","timestamp":1757979417703}
+{"data":"\n","stream":"stdout","timestamp":1757979417703}
+{"data":"   Creating an optimized production build ...\n","stream":"stdout","timestamp":1757979417718}
+{"data":" ✓ Compiled successfully\n","stream":"stdout","timestamp":1757979422298}
+{"data":"   Linting and checking validity of types ...\n","stream":"stdout","timestamp":1757979422298}
+{"data":"Failed to compile.\n\n","stream":"stderr","timestamp":1757979430055}
+{"data":"./lib/db/index.ts:11:29\nType error: Argument of type '[{ client: NeonQueryFunction<false, false>; schema: typeof import(\"/vercel/sandbox/lib/db/schema\"); }]' is not assignable to parameter of type '[string | NeonClient] | [string | NeonClient, DrizzleConfig<typeof import(\"/vercel/sandbox/lib/db/schema\")>] | [DrizzleConfig<typeof import(\"/vercel/sandbox/lib/db/schema\")> & (({ ...; } | { ...; }) & { ...; })]'.\n  Type '[{ client: NeonQueryFunction<false, false>; schema: typeof import(\"/vercel/sandbox/lib/db/schema\"); }]' is not assignable to type '[string | NeonClient] | [DrizzleConfig<typeof import(\"/vercel/sandbox/lib/db/schema\")> & (({ connection: string | PoolConfig; } | { ...; }) & { ...; })]'.\n    Type '[{ client: NeonQueryFunction<false, false>; schema: typeof import(\"/vercel/sandbox/lib/db/schema\"); }]' is not assignable to type '[string | NeonClient]'.\n      Object literal may only specify known properties, and 'client' does not exist in type 'NeonClient'.\n\n   9 | const sql = neon(process.env.DATABASE_URL!);\n  10 |\n> 11 | export const db = drizzle({ client: sql, schema });\n     |                             ^\n  12 |\n  13 | export async function timedDb<T>(label: string, fn: () => Promise<T>): Promise<T> {\n  14 |   const start = performance.now();\n","stream":"stderr","timestamp":1757979430056}
+{"data":"Next.js build worker exited with code: 1 and signal: null\n","stream":"stderr","timestamp":1757979430080}
+{"data":" ELIFECYCLE  Command failed with exit code 1.\n","stream":"stdout","timestamp":1757979430098}

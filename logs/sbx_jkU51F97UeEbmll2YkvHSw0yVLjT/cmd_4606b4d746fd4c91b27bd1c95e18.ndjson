@@ -1,0 +1,6 @@
+{"data":"\n> snap-audience-builder@0.1.0 build /vercel/sandbox\n> next build\n\n  ▲ Next.js 14.2.32\n  - Environments: .env.local\n\n   Creating an optimized production build ...\n","stream":"stdout","timestamp":1757979335467}
+{"data":"Failed to compile.\n\n","stream":"stderr","timestamp":1757979340962}
+{"data":"./lib/db/index.ts\nModule not found: Package path ./upstash-redis/cache is not exported from package /vercel/sandbox/node_modules/drizzle-orm (see exports field in /vercel/sandbox/node_modules/drizzle-orm/package.json)\n\nhttps://nextjs.org/docs/messages/module-not-found\n\nImport trace for requested module:\n./lib/db/repository.ts\n./app/actions.ts\n./app/page.tsx\n\n","stream":"stderr","timestamp":1757979340962}
+{"data":"\n","stream":"stderr","timestamp":1757979340971}
+{"data":"> Build failed because of webpack errors\n","stream":"stderr","timestamp":1757979340971}
+{"data":" ELIFECYCLE  Command failed with exit code 1.\n","stream":"stdout","timestamp":1757979340998}

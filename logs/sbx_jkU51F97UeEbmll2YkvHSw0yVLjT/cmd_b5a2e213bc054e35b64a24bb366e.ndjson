@@ -1,0 +1,36 @@
+{"data":"- Checking registry.\n","stream":"stderr","timestamp":1757978447206}
+{"data":"✔ Checking registry.\n","stream":"stderr","timestamp":1757978447312}
+{"data":"- Updating tailwind.config.ts\n","stream":"stderr","timestamp":1757978447431}
+{"data":"✔ Updating tailwind.config.ts\n","stream":"stderr","timestamp":1757978447432}
+{"data":"- Updating CSS variables in app/globals.css\n","stream":"stderr","timestamp":1757978447542}
+{"data":"✔ Updating CSS variables in app/globals.css\n","stream":"stderr","timestamp":1757978447543}
+{"data":"- Installing dependencies.\n","stream":"stderr","timestamp":1757978447544}
+{"data":"- Installing dependencies.\n","stream":"stderr","timestamp":1757978447544}
+{"data":"✔ Installing dependencies.\n","stream":"stderr","timestamp":1757978449219}
+{"data":"- Updating files.\n","stream":"stderr","timestamp":1757978449219}
+{"data":"ℹ Skipped 47 files: (files might be identical, use --overwrite to overwrite)\n","stream":"stderr","timestamp":1757978453673}
+{"data":"  - components/components/ui/accordion.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/alert.tsx\n  - components/components/ui/aspect-ratio.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/avatar.tsx\n  - components/components/ui/badge.tsx\n  - components/components/ui/breadcrumb.tsx\n  - components/components/ui/button.tsx\n  - components/components/ui/card.tsx\n  - components/components/ui/checkbox.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/collapsible.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/context-menu.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/dialog.tsx\n  - components/components/ui/drawer.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/dropdown-menu.tsx\n  - components/components/ui/hover-card.tsx\n  - components/components/ui/input.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/input-otp.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/label.tsx\n  - components/components/ui/menubar.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/navigation-menu.tsx\n  - components/components/ui/popover.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/progress.tsx\n  - components/components/ui/radio-group.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/resizable.tsx\n  - components/components/ui/scroll-area.tsx\n  - components/components/ui/select.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/separator.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/sheet.tsx\n  - components/components/ui/skeleton.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/slider.tsx\n  - components/components/ui/sonner.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/switch.tsx\n  - components/components/ui/table.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/tabs.tsx\n  - components/components/ui/textarea.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/toggle.tsx\n  - components/components/ui/tooltip.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/hooks/use-mobile.tsx\n  - components/components/ui/alert-dialog.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/calendar.tsx\n  - components/components/ui/carousel.tsx\n","stream":"stdout","timestamp":1757978453674}
+{"data":"  - components/components/ui/pagination.tsx\n  - components/components/ui/chart.tsx\n","stream":"stdout","timestamp":1757978453675}
+{"data":"  - components/components/ui/command.tsx\n  - components/components/ui/form.tsx\n","stream":"stdout","timestamp":1757978453675}
+{"data":"  - components/components/ui/toggle-group.tsx\n","stream":"stdout","timestamp":1757978453675}
+{"data":"  - components/components/ui/sidebar.tsx\n","stream":"stdout","timestamp":1757978453675}
+{"data":"\n","stream":"stdout","timestamp":1757978453675}

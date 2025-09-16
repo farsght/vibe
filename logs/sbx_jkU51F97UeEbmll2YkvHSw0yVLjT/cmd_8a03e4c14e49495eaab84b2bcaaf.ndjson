@@ -1,0 +1,7 @@
+{"data":"\n> snap-audience-builder@0.1.0 build /vercel/sandbox\n> next build\n\n  ▲ Next.js 14.2.32\n  - Environments: .env.local\n\n   Creating an optimized production build ...\n","stream":"stdout","timestamp":1757979395258}
+{"data":" ✓ Compiled successfully\n","stream":"stdout","timestamp":1757979398262}
+{"data":"   Linting and checking validity of types ...\n","stream":"stdout","timestamp":1757979398262}
+{"data":"Failed to compile.\n\n","stream":"stderr","timestamp":1757979405862}
+{"data":"./drizzle.config.ts:17:5\nType error: Object literal may only specify known properties, and 'connectionString' does not exist in type '{ accountId: string; databaseId: string; token: string; }'.\n\n  15 |   driver: \"pg\" as any,\n  16 |   dbCredentials: {\n> 17 |     connectionString: process.env.DATABASE_URL || \"\"\n     |     ^\n  18 |   }\n  19 | };\n  20 |\n","stream":"stderr","timestamp":1757979405863}
+{"data":"Next.js build worker exited with code: 1 and signal: null\n","stream":"stderr","timestamp":1757979405889}
+{"data":" ELIFECYCLE  Command failed with exit code 1.\n","stream":"stdout","timestamp":1757979405908}

@@ -1,0 +1,17 @@
+{"data":"","stream":"stdout","timestamp":1757978429188}
+{"data":"? You need to create a components.json file to add components. Proceed? › (Y/n)","stream":"stdout","timestamp":1757978429188}
+{"data":"","stream":"stdout","timestamp":1757978429189}
+{"data":"✔ You need to create a components.json file to add components. Proceed? … yes\n","stream":"stdout","timestamp":1757978429189}
+{"data":"","stream":"stdout","timestamp":1757978429306}
+{"data":"? Which style would you like to use? › - Use arrow-keys. Return to submit.\n❯   New York (Recommended)\n    Default\n","stream":"stdout","timestamp":1757978429306}
+{"data":"","stream":"stdout","timestamp":1757978429307}
+{"data":"✔ Which style would you like to use? › New York (Recommended)\n","stream":"stdout","timestamp":1757978429310}
+{"data":"","stream":"stdout","timestamp":1757978429310}
+{"data":"","stream":"stdout","timestamp":1757978429311}
+{"data":"? Which color would you like to use as the base color? › - Use arrow-keys. Return to submit.\n❯   Neutral\n    Gray\n    Zinc\n    Stone\n    Slate\n","stream":"stdout","timestamp":1757978429311}
+{"data":"","stream":"stdout","timestamp":1757978429315}
+{"data":"✔ Which color would you like to use as the base color? › Neutral","stream":"stdout","timestamp":1757978429315}
+{"data":"\n","stream":"stdout","timestamp":1757978429316}
+{"data":"","stream":"stdout","timestamp":1757978429317}
+{"data":"- Writing components.json.\n","stream":"stderr","timestamp":1757978429698}
+{"data":"✔ Writing components.json.\n","stream":"stderr","timestamp":1757978429699}

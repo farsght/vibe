@@ -1,0 +1,14 @@
+{"data":"\n> snap-audience-builder@0.1.0 build /vercel/sandbox\n> next build\n\n  ▲ Next.js 14.2.32\n  - Environments: .env.local\n\n   Creating an optimized production build ...\n","stream":"stdout","timestamp":1757979470895}
+{"data":" ✓ Compiled successfully\n","stream":"stdout","timestamp":1757979475887}
+{"data":"   Linting and checking validity of types ...\n","stream":"stdout","timestamp":1757979475887}
+{"data":"   Collecting page data ...\n","stream":"stdout","timestamp":1757979483243}
+{"data":"   Generating static pages (0/4) ...\n","stream":"stdout","timestamp":1757979484522}
+{"data":"   Generating static pages (1/4) \r\n","stream":"stdout","timestamp":1757979484642}
+{"data":"   Generating static pages (2/4) \r\n","stream":"stdout","timestamp":1757979484643}
+{"data":"   Generating static pages (3/4) \r\n","stream":"stdout","timestamp":1757979484781}
+{"data":"{\"level\":\"error\",\"time\":\"2025-09-15T23:38:09.009Z\",\"msg\":\"redis:get:error\",\"err\":\"Dynamic server usage: no-store fetch https://assured-hog-63719.upstash.io/pipeline /\"}\n{\"level\":\"error\",\"time\":\"2025-09-15T23:38:09.018Z\",\"msg\":\"getOptionsAction error\",\"err\":\"Dynamic server usage: no-store fetch https://assured-hog-63719.upstash.io/pipeline /\"}\n{\"level\":\"error\",\"time\":\"2025-09-15T23:38:09.019Z\",\"msg\":\"redis:get:error\",\"err\":\"Dynamic server usage: no-store fetch https://assured-hog-63719.upstash.io/pipeline /\"}\n{\"level\":\"error\",\"time\":\"2025-09-15T23:38:09.019Z\",\"msg\":\"getOptionsAction error\",\"err\":\"Dynamic server usage: no-store fetch https://assured-hog-63719.upstash.io/pipeline /\"}\n","stream":"stderr","timestamp":1757979489173}
+{"data":" ✓ Generating static pages (4/4)\n","stream":"stdout","timestamp":1757979489173}
+{"data":"   Finalizing page optimization ...\n   Collecting build traces ...\n","stream":"stdout","timestamp":1757979489582}
+{"data":"\n","stream":"stdout","timestamp":1757979489843}
+{"data":"Route (app)                              Size     First Load JS\n┌ ƒ /                                    46.4 kB         134 kB\n└ ○ /_not-found                          872 B            88 kB\n+ First Load JS shared by all            87.1 kB\n  ├ chunks/996-f5a87fb91d0ba2b4.js       31.6 kB\n  ├ chunks/bd859cd3-bfefeccdaaf41c46.js  53.6 kB\n  └ other shared chunks (total)          1.87 kB\n\n\n","stream":"stdout","timestamp":1757979489853}
+{"data":"○  (Static)   prerendered as static content\nƒ  (Dynamic)  server-rendered on demand\n\n","stream":"stdout","timestamp":1757979489854}

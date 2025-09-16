@@ -1,0 +1,1 @@
+{"data":"import { neon } from '@neondatabase/serverless'\n\n// Load DATABASE_URL from env and fail clearly if missing\nconst DATABASE_URL = process.env.DATABASE_URL\nif (!DATABASE_URL) {\n","stream":"stdout","timestamp":1757978150344}

@@ -1,0 +1,3 @@
+{"data":"\n> snap-audience-builder@0.1.0 seed /vercel/sandbox\n> tsx scripts/seed.ts\n\n","stream":"stdout","timestamp":1757980616211}
+{"data":"Seed complete (including logs table)\n","stream":"stdout","timestamp":1757980616702}
+{"data":"bash: line 1: jq: command not found\n","stream":"stderr","timestamp":1757980616720}

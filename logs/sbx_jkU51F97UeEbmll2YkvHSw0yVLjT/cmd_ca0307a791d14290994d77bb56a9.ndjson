@@ -1,0 +1,2 @@
+{"data":"[Function: resolve] { transaction: [AsyncFunction (anonymous)] }\n","stream":"stdout","timestamp":1757979647613}
+{"data":"bash: command substitution: line 1: syntax error near unexpected token `('\nbash: command substitution: line 1: `select count(*) from locations'\n","stream":"stderr","timestamp":1757979647614}

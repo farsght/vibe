@@ -1,0 +1,7 @@
+{"data":"\n> snap-audience-builder@0.1.0 build /vercel/sandbox\n> next build\n\n  ▲ Next.js 14.2.32\n  - Environments: .env.local\n\n   Creating an optimized production build ...\n","stream":"stdout","timestamp":1757979358131}
+{"data":" ✓ Compiled successfully\n","stream":"stdout","timestamp":1757979369973}
+{"data":"   Linting and checking validity of types ...\n","stream":"stdout","timestamp":1757979369974}
+{"data":"Failed to compile.\n\n","stream":"stderr","timestamp":1757979376868}
+{"data":"./drizzle.config.ts:6:3\nType error: Type '\"pg\"' is not assignable to type '\"d1-http\"'.\n\n  4 |   schema: \"./lib/db/schema.ts\",\n  5 |   out: \"./drizzle\",\n> 6 |   driver: \"pg\",\n    |   ^\n  7 |   dbCredentials: {\n  8 |     connectionString: process.env.DATABASE_URL || \"\"\n  9 |   }\n","stream":"stderr","timestamp":1757979376868}
+{"data":"Next.js build worker exited with code: 1 and signal: null\n","stream":"stderr","timestamp":1757979376898}
+{"data":" ELIFECYCLE  Command failed with exit code 1.\n","stream":"stdout","timestamp":1757979376910}
