@@ -23,7 +23,7 @@
     "@radix-ui/react-select": "2.2.5",
     "@radix-ui/react-slot": "1.2.3",
     "@vercel/sandbox": "0.0.17",
-    "ai": "5.0.40",
+    "ai": "5.0.52",
     "arctic": "3.7.0",
     "botid": "1.4.5",
     "class-variance-authority": "0.7.1",
