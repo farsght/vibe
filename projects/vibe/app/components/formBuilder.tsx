@@ -2,7 +2,7 @@
 
 import { useTransition, useState, useEffect } from "react"
 import { useForm } from "react-hook-form"
-import { AudienceInput } from "@/app/actions"
+import type { AudienceInput, OptionsResult } from "@/projects/vibe/app/action"
 import { useAudienceStore } from "@/lib/zustand/formStore"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent, CardDescription, CardHeader, CardTitle, CardFooter } from "@/components/ui/card"
@@ -12,7 +12,7 @@ import { Checkbox } from "@/components/ui/checkbox"
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select"
 import { Separator } from "@/components/ui/separator"
 
-type OptionsResult = Awaited<ReturnType<typeof import("@/app/actions").getOptionsAction>>
+// Using the type exported directly from the project action module
 
 type Props = {
   initialOptions: OptionsResult
